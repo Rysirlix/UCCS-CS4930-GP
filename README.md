@@ -131,9 +131,9 @@ You can run Crookie either from the **command line** or using the **Tkinter GUI*
     -  practice /demo presentation
   
 - **Task Assignment**:
-  - `Reese N.`: Example-(ML & Backend)
-  - `Maxwell H.`:(blank)
-  - `Matthew H.`:(blank)
+  - `Reese N.`: ML & Backend
+  - `Maxwell H.`: BE & Extractor
+  - `Matthew H.`: FE & Graph
 
 - **Timeline**:
     - `Week 1-2`:
